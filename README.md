@@ -25,4 +25,3 @@ Abre `index.html` en tu navegador. No necesita build ni servidor: es HTML, CSS y
 ## Créditos
 
 - Tipografías: [Pixelify Sans](https://fonts.google.com/specimen/Pixelify+Sans) y [Nunito](https://fonts.google.com/specimen/Nunito) (Google Fonts).
-- El CV original (`CV inglés.pdf`) se mantiene en la carpeta sin cambios.
