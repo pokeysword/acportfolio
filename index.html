@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Anxo Campos · Portfolio de desarrollo web</title>
+  <meta name="description" content="Portfolio de Anxo Campos, desarrollador web full stack con formación DAW en Vigo, Galicia. Proyectos, stack y contacto.">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&family=Pixelify+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script>
+    document.documentElement.classList.add('js');
+    try {
+      // ?loader=1 fuerza la pantalla de carga (útil para probarla)
+      const forceLoader = /[?&]loader=1(?:&|$)/.test(location.search);
+      if (!forceLoader && localStorage.getItem('anxo-portfolio-loader-v6') === '1') {
+        document.documentElement.classList.add('skip-loader');
+      }
+      if (localStorage.getItem('anxo-portfolio-lang') === 'en') {
+        document.documentElement.lang = 'en';
+      }
+    } catch (e) { /* sin almacenamiento disponible */ }
+  </script>
+  <link rel="stylesheet" href="styles.css">
+  <noscript>
+    <style>
+      .loader { display: none !important; }
+      body.is-loading { overflow: auto !important; }
+    </style>
+  </noscript>
+</head>
+<body class="is-loading">
+
+  <div class="loader" id="loader" role="status" aria-label="Cargando el portfolio" data-en-aria-label="Loading the portfolio">
+    <div class="loader-card">
+      <p class="loader-kicker"><span aria-hidden="true">■</span> ANXO CAMPOS · PORTFOLIO</p>
+      <div class="loader-scene" aria-hidden="true">
+        <svg class="loader-star" viewBox="0 0 7 7" focusable="false">
+          <g fill="currentColor">
+            <rect x="3" y="0" width="1" height="7"/>
+            <rect x="2" y="1" width="3" height="5"/>
+            <rect x="1" y="2" width="5" height="3"/>
+            <rect x="0" y="3" width="7" height="1"/>
+          </g>
+        </svg>
+        <svg class="loader-mountain" viewBox="0 0 64 40" shape-rendering="crispEdges" focusable="false">
+          <g fill="#c9b98f">
+            <rect x="4" y="32" width="56" height="4"/>
+            <rect x="8" y="28" width="48" height="4"/>
+            <rect x="12" y="24" width="40" height="4"/>
+            <rect x="16" y="20" width="32" height="4"/>
+            <rect x="20" y="16" width="24" height="4"/>
+          </g>
+          <g fill="#b09f74">
+            <rect x="44" y="32" width="16" height="4"/>
+            <rect x="40" y="28" width="16" height="4"/>
+            <rect x="36" y="24" width="16" height="4"/>
+            <rect x="32" y="20" width="16" height="4"/>
+            <rect x="28" y="16" width="16" height="4"/>
+          </g>
+          <g fill="#fffdf6">
+            <rect x="24" y="12" width="16" height="4"/>
+            <rect x="28" y="8" width="8" height="4"/>
+          </g>
+          <rect x="32" y="12" width="8" height="4" fill="#e7dcc0"/>
+          <rect x="31" y="0" width="2" height="8" fill="#2a2438"/>
+          <rect x="33" y="1" width="8" height="4" fill="#cf3f56"/>
+        </svg>
+        <img class="loader-skiddo" src="assets/skiddo.png" alt="" width="46" height="62">
+      </div>
+      <div class="loader-progress">
+        <div class="loader-bar" aria-hidden="true"><span></span></div>
+        <svg class="loader-ball" viewBox="0 0 12 12" shape-rendering="crispEdges" aria-hidden="true" focusable="false">
+          <g fill="#cf3f56">
+            <rect x="3" y="1" width="6" height="1"/>
+            <rect x="2" y="2" width="8" height="1"/>
+            <rect x="1" y="3" width="10" height="1"/>
+            <rect x="1" y="4" width="10" height="1"/>
+          </g>
+          <g fill="#fffdf6">
+            <rect x="1" y="6" width="3" height="1"/><rect x="8" y="6" width="3" height="1"/>
+            <rect x="1" y="7" width="3" height="1"/><rect x="8" y="7" width="3" height="1"/>
+            <rect x="1" y="8" width="3" height="1"/><rect x="8" y="8" width="3" height="1"/>
+            <rect x="2" y="9" width="8" height="1"/>
+            <rect x="3" y="10" width="6" height="1"/>
+            <rect x="5" y="7" width="2" height="1"/>
+          </g>
+          <g fill="#2a2438">
+            <rect x="3" y="0" width="6" height="1"/>
+            <rect x="2" y="1" width="1" height="1"/><rect x="9" y="1" width="1" height="1"/>
+            <rect x="1" y="2" width="1" height="1"/><rect x="10" y="2" width="1" height="1"/>
+            <rect x="0" y="3" width="1" height="1"/><rect x="11" y="3" width="1" height="1"/>
+            <rect x="0" y="4" width="1" height="1"/><rect x="11" y="4" width="1" height="1"/>
+            <rect x="0" y="5" width="12" height="1"/>
+            <rect x="0" y="6" width="1" height="1"/><rect x="4" y="6" width="4" height="1"/><rect x="11" y="6" width="1" height="1"/>
+            <rect x="0" y="7" width="1" height="1"/><rect x="4" y="7" width="1" height="1"/><rect x="7" y="7" width="1" height="1"/><rect x="11" y="7" width="1" height="1"/>
+            <rect x="0" y="8" width="1" height="1"/><rect x="4" y="8" width="4" height="1"/><rect x="11" y="8" width="1" height="1"/>
+            <rect x="1" y="9" width="1" height="1"/><rect x="10" y="9" width="1" height="1"/>
+            <rect x="2" y="10" width="1" height="1"/><rect x="9" y="10" width="1" height="1"/>
+            <rect x="3" y="11" width="6" height="1"/>
+          </g>
+        </svg>
+        <span class="loader-pct" aria-hidden="true">0%</span>
+      </div>
+      <p class="loader-text" data-en-html="Loading<span>.</span><span>.</span><span>.</span>">Cargando<span>.</span><span>.</span><span>.</span></p>
+    </div>
+  </div>
+
+  <a class="skip-link" href="#contenido" data-en="Skip to content">Saltar al contenido</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <div class="brand">
+        <button class="brand-badge" id="game-open" type="button" aria-label="Abrir el minijuego de Skiddo" aria-haspopup="dialog" data-en-aria-label="Open the Skiddo minigame">
+          <img src="assets/skiddo.png" alt="" width="46" height="62">
+        </button>
+        <a class="brand-name" href="#inicio">Anxo Campos</a>
+      </div>
+      <nav class="nav" aria-label="Navegación principal" data-en-aria-label="Main navigation">
+        <ul>
+          <li><a href="#inicio" class="active" data-en="Home">Inicio</a></li>
+          <li><a href="#sobre-mi" data-en="About me">Sobre mí</a></li>
+          <li><a href="#stack" data-en="Stack">Stack</a></li>
+          <li><a href="#proyectos" data-en="Projects">Proyectos</a></li>
+          <li><a href="#formacion" data-en="Education">Formación</a></li>
+          <li><a href="#extra" data-en="Extra">Extra</a></li>
+          <li><a href="#contacto" data-en="Contact">Contacto</a></li>
+          <li class="lang-switch" role="group" aria-label="Idioma / Language">
+            <button class="lang-btn active" type="button" data-lang="es" aria-pressed="true">ES</button>
+            <button class="lang-btn" type="button" data-lang="en" aria-pressed="false">EN</button>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido">
+
+    <!-- ================= HERO ================= -->
+    <section id="inicio" class="hero wrap">
+      <div class="hero-copy">
+        <p class="kicker" data-en="Portfolio · Web development">Portfolio · Desarrollo web</p>
+        <h1 data-en-html='Hi! I’m <span class="accent">Anxo Campos</span>'>¡Hola! Soy <span class="accent">Anxo Campos</span></h1>
+        <p class="subtitle" data-en="Full-stack web developer · DAW · Vigo, Galicia">Desarrollador web full stack · DAW · Vigo, Galicia</p>
+        <div class="dialog">
+          <p class="type-text" data-typewriter="Construyo aplicaciones web de punta a punta: interfaces con JavaScript y Vue, backend con Java o PHP, bases de datos SQL/NoSQL y despliegue en Linux. Busco mi primera oportunidad como dev." data-typewriter-en="I build web apps end to end: interfaces with JavaScript and Vue, backends in Java or PHP, SQL/NoSQL databases and deployment on Linux. Looking for my first opportunity as a dev.">Construyo aplicaciones web de punta a punta: interfaces con JavaScript y Vue, backend con Java o PHP, bases de datos SQL/NoSQL y despliegue en Linux. Busco mi primera oportunidad como dev.</p>
+          <span class="cursor" aria-hidden="true">▼</span>
+        </div>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#proyectos" data-en="See projects">Ver proyectos</a>
+          <a class="btn" href="#contacto" data-en="Contact">Contacto</a>
+        </div>
+      </div>
+
+      <aside class="hero-side">
+        <svg class="sparkle sparkle-a" viewBox="0 0 7 7" aria-hidden="true" focusable="false">
+          <g fill="currentColor">
+            <rect x="3" y="0" width="1" height="7"/>
+            <rect x="2" y="1" width="3" height="5"/>
+            <rect x="1" y="2" width="5" height="3"/>
+            <rect x="0" y="3" width="7" height="1"/>
+          </g>
+        </svg>
+
+        <div class="trainer-card">
+          <div class="card-banner">
+            <span data-en="Developer card">Ficha de desarrollador</span>
+            <span>Nº 001</span>
+          </div>
+          <div class="card-screen">
+            <svg class="sprite" viewBox="0 0 16 16" role="img" aria-label="Ordenador retro dibujado en pixel art" data-en-aria-label="Retro computer drawn in pixel art" shape-rendering="crispEdges" focusable="false">
+              <rect x="3" y="14" width="10" height="1" fill="#2a2438" opacity=".14"/>
+              <rect x="7" y="12" width="2" height="1" fill="#cbbc93"/>
+              <rect x="4" y="13" width="8" height="1" fill="#b9a97e"/>
+              <rect x="1" y="1" width="14" height="11" fill="#ece1c4"/>
+              <rect x="1" y="1" width="14" height="1" fill="#f6ecd4"/>
+              <rect x="1" y="10" width="14" height="2" fill="#dccda4"/>
+              <rect x="1" y="1" width="1" height="11" fill="#f6ecd4"/>
+              <rect x="14" y="1" width="1" height="11" fill="#d2c299"/>
+              <rect x="3" y="2" width="10" height="8" fill="#2a2438"/>
+              <rect x="4" y="3" width="8" height="6" fill="#1d2a24"/>
+              <g fill="#9edb63">
+                <rect x="5" y="4" width="2" height="1"/>
+                <rect x="8" y="4" width="2" height="1"/>
+                <rect x="5" y="5" width="5" height="1"/>
+                <rect x="7" y="6" width="2" height="1"/>
+                <rect x="10" y="6" width="1" height="1"/>
+                <rect x="5" y="7" width="3" height="1"/>
+                <rect x="9" y="7" width="2" height="1"/>
+              </g>
+              <rect class="cursor-px" x="5" y="8" width="1" height="1" fill="#9edb63"/>
+              <rect x="12" y="10" width="1" height="1" fill="#cf3f56"/>
+            </svg>
+            <div class="card-id">
+              <p class="card-name">ANXO CAMPOS</p>
+              <p class="card-class" data-en="Class: Web Dev">Clase: Dev Web</p>
+              <p class="card-class card-lv" data-en="Lv. 1 · Junior">Niv. 1 · Junior</p>
+            </div>
+          </div>
+          <dl class="card-stats">
+            <div><dt data-en="REGION">REGIÓN</dt><dd>Vigo, Galicia</dd></div>
+            <div><dt data-en="EDUCATION">FORMACIÓN</dt><dd>CFGS DAW</dd></div>
+            <div><dt data-en="LANGUAGES">IDIOMAS</dt><dd>ES · GL · EN B2</dd></div>
+            <div><dt data-en="GOAL">OBJETIVO</dt><dd data-en="Internship / Junior">Prácticas / Junior</dd></div>
+          </dl>
+          <div class="card-hp">
+            <span data-en="MOTIVATION">MOTIVACIÓN</span>
+            <div class="hp-bar"><span class="hp-fill" style="--hp: 100%"></span></div>
+            <span>MAX</span>
+          </div>
+        </div>
+
+        <svg class="sparkle sparkle-b" viewBox="0 0 7 7" aria-hidden="true" focusable="false">
+          <g fill="currentColor">
+            <rect x="3" y="0" width="1" height="7"/>
+            <rect x="2" y="1" width="3" height="5"/>
+            <rect x="1" y="2" width="5" height="3"/>
+            <rect x="0" y="3" width="7" height="1"/>
+          </g>
+        </svg>
+      </aside>
+    </section>
+
+    <!-- ================= SOBRE MÍ ================= -->
+    <section id="sobre-mi" class="section wrap">
+      <header class="section-head reveal">
+        <span class="chapter">01</span>
+        <h2 data-en="About me">Sobre mí</h2>
+        <span class="rule" aria-hidden="true"></span>
+      </header>
+      <div class="about-grid">
+        <div class="about-text reveal">
+          <p data-en-html='I’m Anxo, a full-stack web developer with a <strong>DAW</strong> degree from IES de Teis, Vigo. I work across the whole cycle: responsive layouts, client-side logic with JavaScript and TypeScript, backends in Java or PHP, relational and NoSQL databases, and web application deployment.'>Soy Anxo, desarrollador web full stack titulado en <strong>DAW</strong> por el IES de Teis, en Vigo. Me muevo por todo el ciclo: maquetación responsive, lógica de cliente con JavaScript y TypeScript, backend en Java o PHP, bases de datos relacionales y NoSQL, y despliegue de aplicaciones web.</p>
+          <p data-en="I like code that reads easily and interfaces that feel natural: reusable components, clear structure and careful details. I learn fast and enjoy technical problems that force you to stop, read and test.">Me gusta el código que se lee fácil y las interfaces que se sienten naturales: componentes reutilizables, estructura clara y detalles cuidados. Aprendo rápido y disfruto los problemas técnicos que obligan a pararse, leer y probar.</p>
+          <p data-en="From my lifeguard days I keep first aid, calm under pressure and dealing with the public: skills that also add up inside a development team.">De mi etapa de socorrista me llevo primeros auxilios, calma bajo presión y trato con el público: cosas que también suman dentro de un equipo de desarrollo.</p>
+        </div>
+        <aside class="facts reveal" style="--d: .1s">
+          <h3 data-en="Quick facts">Ficha rápida</h3>
+          <dl>
+            <div class="row"><dt data-en="LOCATION">UBICACIÓN</dt><dd>Vigo, Galicia</dd></div>
+            <div class="row"><dt data-en="PROFILE">PERFIL</dt><dd>Full stack · DAW</dd></div>
+            <div class="row"><dt data-en="LANGUAGES">IDIOMAS</dt><dd>ES · GL · EN B2</dd></div>
+            <div class="row"><dt data-en="LICENCE">CARNET</dt><dd>B</dd></div>
+            <div class="row"><dt data-en="REFERENCES">REFERENCIAS</dt><dd data-en="On request">Bajo petición</dd></div>
+          </dl>
+          <p class="mission" data-en-html='<span>Current mission</span> Find my first team as a web developer.'><span>Misión actual</span> Encontrar mi primer equipo como desarrollador web.</p>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ================= STACK ================= -->
+    <section id="stack" class="section wrap">
+      <header class="section-head reveal">
+        <span class="chapter">02</span>
+        <h2 data-en="Stack &amp; tools">Stack y herramientas</h2>
+        <span class="rule" aria-hidden="true"></span>
+      </header>
+      <div class="skills-grid">
+        <div class="skill-group reveal">
+          <h3 class="skill-title"><span class="dot dot-red" aria-hidden="true"></span> Frontend</h3>
+          <ul class="chips">
+            <li class="chip chip-red">HTML5</li>
+            <li class="chip chip-red">CSS3</li>
+            <li class="chip chip-red">JavaScript</li>
+            <li class="chip chip-red">TypeScript</li>
+            <li class="chip chip-red">Vue</li>
+            <li class="chip chip-red">Bootstrap</li>
+            <li class="chip chip-red" data-en="Responsive design">Diseño responsive</li>
+            <li class="chip chip-red">JSON</li>
+          </ul>
+        </div>
+        <div class="skill-group reveal" style="--d: .08s">
+          <h3 class="skill-title"><span class="dot dot-teal" aria-hidden="true"></span> Backend</h3>
+          <ul class="chips">
+            <li class="chip chip-teal">Java</li>
+            <li class="chip chip-teal">PHP</li>
+            <li class="chip chip-teal">Python</li>
+            <li class="chip chip-teal" data-en="OOP">POO</li>
+            <li class="chip chip-teal">MVC</li>
+            <li class="chip chip-teal">APIs REST</li>
+          </ul>
+        </div>
+        <div class="skill-group reveal">
+          <h3 class="skill-title"><span class="dot dot-yellow" aria-hidden="true"></span> <span data-en="Databases">Bases de datos</span></h3>
+          <ul class="chips">
+            <li class="chip chip-yellow">SQL</li>
+            <li class="chip chip-yellow">MySQL</li>
+            <li class="chip chip-yellow">MongoDB</li>
+            <li class="chip chip-yellow" data-en="Relational modeling">Modelado relacional</li>
+          </ul>
+        </div>
+        <div class="skill-group reveal" style="--d: .08s">
+          <h3 class="skill-title"><span class="dot dot-blue" aria-hidden="true"></span> <span data-en="Tools &amp; deployment">Herramientas y despliegue</span></h3>
+          <ul class="chips">
+            <li class="chip chip-blue">Git</li>
+            <li class="chip chip-blue">GitHub</li>
+            <li class="chip chip-blue">VS Code</li>
+            <li class="chip chip-blue">Eclipse</li>
+            <li class="chip chip-blue">Postman</li>
+            <li class="chip chip-blue">Maven</li>
+            <li class="chip chip-blue">Docker</li>
+            <li class="chip chip-blue">Linux</li>
+            <li class="chip chip-blue">Apache</li>
+            <li class="chip chip-blue">Tomcat</li>
+          </ul>
+        </div>
+        <div class="skill-group grid-wide reveal">
+          <h3 class="skill-title"><span class="dot dot-red" aria-hidden="true"></span> <span data-en="Soft skills">Competencias</span></h3>
+          <ul class="chips">
+            <li class="chip chip-red" data-en="Teamwork">Trabajo en equipo</li>
+            <li class="chip chip-red" data-en="Organization &amp; planning">Organización y planificación</li>
+            <li class="chip chip-red" data-en="Stress management">Gestión del estrés</li>
+            <li class="chip chip-red" data-en="Calm under pressure">Calma bajo presión</li>
+            <li class="chip chip-red" data-en="Customer service">Atención al cliente</li>
+            <li class="chip chip-red" data-en="Communication">Comunicación</li>
+            <li class="chip chip-red" data-en="Motivation">Motivación</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="languages reveal">
+        <h3 class="skill-title"><span class="dot dot-teal" aria-hidden="true"></span> <span data-en="Languages">Idiomas</span></h3>
+        <div class="lang-row">
+          <span class="lang-name" data-en="Spanish">Español</span>
+          <div class="hp-bar"><span class="hp-fill" style="--hp: 100%"></span></div>
+          <span class="lang-level" data-en="Native">Nativo</span>
+        </div>
+        <div class="lang-row">
+          <span class="lang-name" data-en="Galician">Gallego</span>
+          <div class="hp-bar"><span class="hp-fill" style="--hp: 100%"></span></div>
+          <span class="lang-level" data-en="Native">Nativo</span>
+        </div>
+        <div class="lang-row">
+          <span class="lang-name" data-en="English">Inglés</span>
+          <div class="hp-bar hp-mid"><span class="hp-fill" style="--hp: 62%"></span></div>
+          <span class="lang-level">B2</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= PROYECTOS ================= -->
+    <section id="proyectos" class="section wrap">
+      <header class="section-head reveal">
+        <span class="chapter">03</span>
+        <h2 data-en="Projects">Proyectos</h2>
+        <span class="rule" aria-hidden="true"></span>
+      </header>
+      <div class="project-grid">
+        <article class="project reveal">
+          <div class="badges">
+            <span class="chip chip-red" data-en="1ST PLACE">1º PUESTO</span>
+            <span class="chip chip-plain">InnovaTechFP26</span>
+          </div>
+          <h3>Maneva</h3>
+          <p data-en="Challenge 02 at InnovaTechFP26, proposed by L'Oréal: designing a digital solution for hair-salon appointment management. We developed the proposal and took first place.">Reto 02 de InnovaTechFP26, propuesto por L'Oréal: diseñar una solución digital para la gestión de citas en peluquerías. Desarrollamos la propuesta y nos llevamos el primer puesto.</p>
+          <div class="project-links">
+            <a class="link-pill" href="https://github.com/JoseEstevez520/Maneva" target="_blank" rel="noopener noreferrer" data-en="View repository ↗">Ver repositorio ↗</a>
+          </div>
+        </article>
+
+        <article class="project reveal" style="--d: .1s">
+          <div class="badges">
+            <span class="chip chip-teal" data-en="2ND PLACE">2º PUESTO</span>
+            <span class="chip chip-plain">USC × GDG</span>
+          </div>
+          <h3>Impacthon · Reto Camelia</h3>
+          <p data-en="High-intensity hackathon organized by USC and GDG. In a multidisciplinary team we tackled the Camelia Challenge: problem analysis, proposal definition and final pitch to the judges. Second place in the category.">Hackatón de alta intensidad organizado por la USC y GDG. En un equipo multidisciplinar trabajamos el Reto Camelia: análisis del problema, definición de la propuesta y presentación final ante el jurado. Segundo puesto en la categoría.</p>
+          <div class="project-links">
+            <a class="link-pill" href="https://impacthon-web.vercel.app/" target="_blank" rel="noopener noreferrer" data-en="View demo ↗">Ver demo ↗</a>
+            <a class="link-pill" href="https://github.com/Varo-27/Impacthon_investigacion" target="_blank" rel="noopener noreferrer" data-en="View repository ↗">Ver repositorio ↗</a>
+          </div>
+        </article>
+
+        <article class="project reveal">
+          <div class="badges">
+            <span class="chip chip-yellow" data-en="PERSONAL PROJECT">PROYECTO PROPIO</span>
+            <span class="chip chip-plain">HTML · CSS · JS</span>
+          </div>
+          <h3 data-en="This portfolio">Este portfolio</h3>
+          <p data-en="Design and development of this very portfolio: responsive layout with modern CSS, design tokens, IntersectionObserver animations, a typewriter effect and accessible navigation. No frameworks.">Diseño y desarrollo de este mismo portfolio: maquetación responsive con CSS moderno, variables de diseño, animaciones con IntersectionObserver, efecto máquina de escribir y navegación accesible. Sin frameworks.</p>
+        </article>
+
+        <article class="project project-locked reveal" style="--d: .1s">
+          <p class="pixel-q" aria-hidden="true">?</p>
+          <h3 data-en="Next project">Próximo proyecto</h3>
+          <p data-en="A slot reserved for the next challenge.">Espacio reservado para el siguiente reto.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ================= FORMACIÓN ================= -->
+    <section id="formacion" class="section wrap">
+      <header class="section-head reveal">
+        <span class="chapter">04</span>
+        <h2 data-en="Education">Formación</h2>
+        <span class="rule" aria-hidden="true"></span>
+      </header>
+      <div class="edu-grid">
+        <article class="edu-card reveal">
+          <span class="chip chip-yellow" data-en="GRADUATED">TITULADO</span>
+          <h3>CFGS en Desarrollo de Aplicaciones Web (DAW)</h3>
+          <p class="edu-org">IES de Teis · Vigo</p>
+          <p class="edu-desc" data-en="Higher-level programme focused on full-stack web development: programming, relational and non-relational databases, client and server development, deployment and responsive design.">Ciclo superior orientado al desarrollo web full stack: programación, bases de datos relacionales y no relacionales, desarrollo cliente y servidor, despliegue y diseño responsive.</p>
+        </article>
+        <article class="edu-card reveal" style="--d: .1s">
+          <span class="chip chip-teal" data-en="COMPLETED">FINALIZADO</span>
+          <h3 data-en="High school diploma">Bachillerato</h3>
+          <p class="edu-org">IES Mendiño · Redondela</p>
+          <p class="edu-desc" data-en="Post-compulsory secondary education. The foundation to keep growing towards software development.">Educación secundaria postobligatoria. Base para seguir creciendo hacia el desarrollo de software.</p>
+        </article>
+        <article class="edu-card grid-wide reveal">
+          <span class="chip chip-yellow">NOV 2026</span>
+          <h3>GDG DevFest Santiago de Compostela</h3>
+          <p class="edu-org" data-en="Santiago de Compostela · 4–5 Nov 2026">Santiago de Compostela · 4–5 nov 2026</p>
+          <p class="edu-desc" data-en="Technical sessions on software development, web and cloud technologies within the Google ecosystem, plus networking with the local developer community.">Sesiones técnicas de desarrollo de software, tecnologías web y cloud dentro del ecosistema de Google, además de networking con la comunidad local de desarrolladores.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ================= EXTRA ================= -->
+    <section id="extra" class="section wrap">
+      <header class="section-head reveal">
+        <span class="chapter">05</span>
+        <h2 data-en="Beyond code">Fuera del código</h2>
+        <span class="rule" aria-hidden="true"></span>
+      </header>
+      <div class="extra-grid">
+        <article class="extra-card reveal">
+          <span class="chip chip-red" data-en="SUMMER 2026">VERANO 2026</span>
+          <h3 data-en="Beach lifeguard · Vigo">Socorrista de playa · Vigo</h3>
+          <p data-en="A seasonal job that gave me much more than a tan: first aid, water rescue and direct contact with the public. A plus for any team.">Experiencia de temporada que me dejó mucho más que un bronceado: primeros auxilios, rescate y trato directo con el público. Un plus para cualquier equipo.</p>
+          <ul class="quest-list">
+            <li data-en="Surveillance, water rescue and first aid (BLS, CPR, AED) on the beach.">Vigilancia, rescate acuático y primeros auxilios (SVB, RCP y DESA) en playa.</li>
+            <li data-en="Risk prevention, flag system and coordination with emergency services.">Prevención de riesgos, sistema de banderas y coordinación con servicios de emergencia.</li>
+            <li data-en="Public assistance and upkeep of equipment and the station.">Atención al público y mantenimiento del material y del puesto.</li>
+          </ul>
+        </article>
+        <article class="extra-card reveal" style="--d: .1s">
+          <h3 data-en="Interests">Intereses</h3>
+          <ul class="leader-list">
+            <li><span data-en="Video games &amp; anime">Videojuegos y anime</span><span class="leader" aria-hidden="true"></span><span data-en="creativity &amp; adaptability">creatividad y adaptación</span></li>
+            <li><span data-en="Football">Fútbol</span><span class="leader" aria-hidden="true"></span><span data-en="teamwork">trabajo en equipo</span></li>
+            <li><span data-en="Swimming">Natación</span><span class="leader" aria-hidden="true"></span><span data-en="discipline &amp; endurance">disciplina y constancia</span></li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- ================= CONTACTO ================= -->
+    <section id="contacto" class="section wrap">
+      <header class="section-head reveal">
+        <span class="chapter">06</span>
+        <h2 data-en="Contact">Contacto</h2>
+        <span class="rule" aria-hidden="true"></span>
+      </header>
+      <div class="contact-card reveal">
+        <svg class="sparkle contact-sparkle" viewBox="0 0 7 7" aria-hidden="true" focusable="false">
+          <g fill="currentColor">
+            <rect x="3" y="0" width="1" height="7"/>
+            <rect x="2" y="1" width="3" height="5"/>
+            <rect x="1" y="2" width="5" height="3"/>
+            <rect x="0" y="3" width="7" height="1"/>
+          </g>
+        </svg>
+        <h3 class="contact-title" data-en="Shall we write the next line together?">¿Escribimos la siguiente línea juntos?</h3>
+        <p class="contact-text" data-en="I’m looking for my first internship or a junior position as a web developer. If you think I fit your team, I’d love to hear from you!">Estoy buscando mis primeras prácticas o un puesto junior como desarrollador web. Si crees que puedo encajar en tu equipo, ¡me encantará hablar contigo!</p>
+        <ul class="contact-list">
+          <li><span class="label" data-en="LOCATION">UBICACIÓN</span><span data-en="Vigo, Galicia (Spain)">Vigo, Galicia (España)</span></li>
+          <li><span class="label">EMAIL</span><a href="mailto:anxocamposcastro2005@gmail.com">anxocamposcastro2005@gmail.com</a></li>
+          <li><span class="label" data-en="REFERENCES">REFERENCIAS</span><span data-en="Available on request">Disponibles bajo petición</span></li>
+        </ul>
+        <div class="contact-actions">
+          <a class="btn btn-primary" href="mailto:anxocamposcastro2005@gmail.com" data-en="Send email">Enviar email</a>
+          <a class="btn btn-ghost" href="#inicio" data-en="Back to start">Volver al inicio</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p><span class="footer-star" aria-hidden="true">✦</span> © <span data-year>2026</span> Anxo Campos · Vigo, Galicia</p>
+      <p data-en="Made with HTML, CSS, JavaScript and pixel love.">Hecho con HTML, CSS, JavaScript y cariño pixelado.</p>
+      <p><a href="#inicio" data-en="▲ Back to top">▲ Volver arriba</a></p>
+    </div>
+  </footer>
+
+  <div class="modal" id="game-modal" role="dialog" aria-modal="true" aria-labelledby="game-title" hidden>
+    <div class="modal-card">
+      <header class="modal-head">
+        <span class="modal-shiny" aria-hidden="true" title="¡Skiddo shiny!">
+          <svg viewBox="0 0 9 9" focusable="false">
+            <g fill="currentColor">
+              <rect x="4" y="0" width="1" height="2"/>
+              <rect x="3" y="2" width="3" height="2"/>
+              <rect x="0" y="4" width="9" height="1"/>
+              <rect x="1" y="5" width="7" height="1"/>
+              <rect x="2" y="6" width="5" height="1"/>
+              <rect x="2" y="7" width="2" height="1"/><rect x="5" y="7" width="2" height="1"/>
+              <rect x="1" y="8" width="2" height="1"/><rect x="6" y="8" width="2" height="1"/>
+            </g>
+          </svg>
+        </span>
+        <h2 id="game-title">Skiddo Runner</h2>
+        <button class="modal-close" type="button" aria-label="Cerrar el minijuego" data-en-aria-label="Close the minigame">X</button>
+      </header>
+      <div class="game-shell">
+        <canvas id="game-canvas" width="720" height="240" role="img" aria-label="Minijuego: Skiddo corre, salta Sudowoodo y se mete en su Pokéball para esquivar a Fletchling" data-en-aria-label="Minigame: Skiddo runs, jumps over Sudowoodo and hides in its Pokéball to dodge Fletchling">Tu navegador no soporta canvas.</canvas>
+        <div class="game-actions">
+          <button class="btn btn-mini" type="button" data-game-jump data-en="Jump">Saltar</button>
+          <button class="btn btn-mini" type="button" data-game-duck data-en="Duck">Agacharse</button>
+        </div>
+        <p class="game-note" data-en="Space or ↑ to jump · ↓ (hold) to duck · also with click or tap">Espacio o ↑ para saltar · ↓ (mantener) para agacharte · también con clic o toque</p>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+  <script src="game.js"></script>
+</body>
+</html>
